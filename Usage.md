@@ -33,7 +33,7 @@ $jwt = (new Jweety\Jwt())
     ->withClaim('sub', 1234567890)
     ->withClaim('name', 'John Doe')
     ->withClaim('admin', true)
-    ->withExpirationTime(new DateInterval('PT7D')) // 7 days(s)
+    ->withExpirationTime(new DateInterval('P7D')) // 7 days(s)
     ->withIssuer('http://api.domain.tld')
     ->withIssuanceTime(time())
     ->withNotBeforeTime(time() + 3600) // Only after 1 hour from now
