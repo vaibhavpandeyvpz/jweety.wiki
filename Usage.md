@@ -1,6 +1,6 @@
 # Decoding
 
-Decoding a [JWT] token with this library is the easiest thing you could do in your life. In decoding process, **Jweety** automatically validates (if configured to and are present) `aud`, `exp`, `iat`, `iss` and `nbf` claims.
+Decoding a [JWT](https://jwt.io) token with this library is the easiest thing you could do in your life. In decoding process, **Jweety** automatically validates (if configured to and are present) `aud`, `exp`, `iat`, `iss` and `nbf` claims.
 
 To decode just create an instance of `Jweety\EncoderInterface` as follows and decode a token string:
 
